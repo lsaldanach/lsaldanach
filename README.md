@@ -1,16 +1,13 @@
-## Hi there 👋
+🙋‍♂️ About me
 
-<!--
-**lsaldanach/lsaldanach** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Working at **Neos Linx**, an **AI software company**, building web products and AI-powered tools.
+💻 Focused on full-stack development, cloud infrastructure, and modern web applications.
+🤖 Diving into **AI agents**, scalable architectures, and automation.
+⚡ Always open to connecting, building side projects, or chatting about **startups, AI projects :)**
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,py,react,fastapi,postgres,docker,aws,cloudflare,figma,git,github&perline=7" />
+</p>
