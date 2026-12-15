@@ -1,9 +1,9 @@
-🙋‍♂️ About me
+### 🙋‍♂️ About me
 
-🚀 Working at **Neos Linx**, an **AI software company**, building web products and AI-powered tools.
-💻 Focused on full-stack development, cloud infrastructure, and modern web applications.
-🤖 Diving into **AI agents**, scalable architectures, and automation.
-⚡ Always open to connecting, building side projects, or chatting about **startups, AI projects :)**
+- 🚀 Working at **Neos Linx**, an **AI software company**, building web products and AI-powered tools.
+- 💻 Focused on full-stack development, cloud infrastructure, and modern web applications.
+- 🌱 Diving into **AI agents**, scalable architectures, and automation.
+- ⚡ Always open to connecting, building side projects, or chatting about tech and AI.
 
 
 🛠 Stack
