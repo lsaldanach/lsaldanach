@@ -9,5 +9,5 @@
 🛠 Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,py,react,fastapi,postgres,docker,aws,cloudflare,figma,git,github&perline=7" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,py,react,fastapi,postgres,sql,docker,aws,cloudflare,figma,git,github&perline=7" />
 </p>
